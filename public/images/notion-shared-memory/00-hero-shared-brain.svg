@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 630" role="img" aria-labelledby="title desc">
+<title id="title">One shared brain for every AI agent</title>
+<desc id="desc">Several agent nodes connect to one central shared memory hub.</desc>
+<rect width="1200" height="630" fill="#0f172a"/>
+<style>
+  .h{font:700 54px Arial,Helvetica,sans-serif;fill:#ffffff}
+  .b{font:400 26px Arial,Helvetica,sans-serif;fill:#cbd5e1}
+  .node{fill:#1e293b;stroke:#38bdf8;stroke-width:3}
+  .line{stroke:#38bdf8;stroke-width:4;opacity:.75}
+</style>
+<path d="M250 150 L520 285 M250 480 L520 345 M950 150 L680 285 M950 480 L680 345" class="line"/>
+<circle cx="600" cy="315" r="118" fill="#2563eb"/>
+<circle cx="600" cy="315" r="88" fill="none" stroke="#bfdbfe" stroke-width="3" stroke-dasharray="10 10"/>
+<text x="600" y="300" text-anchor="middle" font-family="Arial" font-size="34" font-weight="700" fill="#fff">SHARED</text>
+<text x="600" y="342" text-anchor="middle" font-family="Arial" font-size="34" font-weight="700" fill="#fff">MEMORY</text>
+<g font-family="Arial" font-size="25" font-weight="700" fill="#e2e8f0" text-anchor="middle">
+  <rect x="105" y="105" width="290" height="90" rx="22" class="node"/><text x="250" y="160">Coding agent</text>
+  <rect x="105" y="435" width="290" height="90" rx="22" class="node"/><text x="250" y="490">Assistant</text>
+  <rect x="805" y="105" width="290" height="90" rx="22" class="node"/><text x="950" y="160">Chat agent</text>
+  <rect x="805" y="435" width="290" height="90" rx="22" class="node"/><text x="950" y="490">Always-on agent</text>
+</g>
+<text x="600" y="92" text-anchor="middle" class="h">One shared brain for every agent</text>
+<text x="600" y="575" text-anchor="middle" class="b">Notion + Lore · memory every agent can read and write</text>
+</svg>

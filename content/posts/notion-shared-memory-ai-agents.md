@@ -2,8 +2,8 @@
 title: "Notion as Shared Memory for All My AI Agents"
 datePublished: "2026-12-25"
 slug: "notion-shared-memory-ai-agents"
-coverImage: "/images/notion-shared-memory/00-hero-shared-brain.png"
-cover: "/images/notion-shared-memory/00-hero-shared-brain.png"
+coverImage: "/images/notion-shared-memory/00-hero-shared-brain.svg"
+cover: "/images/notion-shared-memory/00-hero-shared-brain.svg"
 tags:
   - "AI Agents"
   - "Agentic AI"
@@ -15,7 +15,7 @@ excerpt: "Every AI agent I use has its own siloed memory, so I repeat the same c
 
 # Notion as Shared Memory for All My AI Agents
 
-![Hero image: several AI agents connected to one shared memory hub](/images/notion-shared-memory/00-hero-shared-brain.png)
+![Hero image: several AI agents connected to one shared memory hub](/images/notion-shared-memory/00-hero-shared-brain.svg)
 *One shared brain for every agent — the idea behind Notion's Lore.*
 
 I run more than one AI agent in my daily work. One lives on my home machine and handles always-on tasks. Another helps me write, plan, and research. A coding agent helps me build. Each one is useful. Each one also has the same annoying problem: it only knows what *it* has seen.
@@ -30,7 +30,7 @@ This post explains how that works, why it is attractive, where it honestly falls
 
 Today, most agents keep memory in their own silo. A chat app remembers your chats. A coding agent remembers your repo. A personal assistant remembers your calendar. None of them share.
 
-![Diagram: three agents, each with its own isolated session memory and no sharing between them](/images/notion-shared-memory/01-siloed-agents-problem.png)
+![Diagram: three agents, each with its own isolated session memory and no sharing between them](/images/notion-shared-memory/01-siloed-agents-problem.svg)
 *Siloed memory: every agent starts from zero, and facts drift apart.*
 
 This creates three practical problems. **Repeated context:** every new agent starts from zero, and you re-explain the same background, slightly differently each time. **Inconsistent facts:** one agent thinks a project is active, another thinks it was parked, and both act confidently. **No compounding:** the promise of agents is that they get better the longer they work with you, but if learning is trapped inside each tool, switching tools means starting over.
@@ -53,17 +53,17 @@ A Lore vault is a Notion page with five databases:
 
 Agents access the vault through MCP tools. Humans access the same information through Notion directly — after all, every memory is just a Notion page — or through a CLI. Hooks are meant to make the standard path hands-off: a session starts with relevant context, fetches or stores memories as needed, and quietly saves new information in the background.
 
-![Architecture diagram: Claude Code, ChatGPT and a custom agent connect through MCP to a Notion Lore vault with Projects, Topics, Memories, Entities and Facts databases; a human reads and edits Notion directly](/images/notion-shared-memory/02-lore-architecture.png)
+![Architecture diagram: Claude Code, ChatGPT and a custom agent connect through MCP to a Notion Lore vault with Projects, Topics, Memories, Entities and Facts databases; a human reads and edits Notion directly](/images/notion-shared-memory/02-lore-architecture.svg)
 *Lore architecture: every agent talks to one Notion vault through MCP, while humans keep direct access.*
 
 My favourite design decision is about cleanliness. Notion is blunt about it: the first bad version of a memory system is "a junk drawer with an API." So in Lore, **facts expire by default** and need continual reinforcement to stay relevant. Relationships like *supersedes* and *conflicts_with* make updates explicit instead of silently overwriting. Memory is something you maintain, not something you accumulate forever.
 
-![Memory lifecycle diagram: an agent writes a fact with provenance and expiry, later sessions retrieve it, reinforcement keeps it alive, otherwise it expires; changed facts supersede or conflict explicitly](/images/notion-shared-memory/03-memory-lifecycle.png)
+![Memory lifecycle diagram: an agent writes a fact with provenance and expiry, later sessions retrieve it, reinforcement keeps it alive, otherwise it expires; changed facts supersede or conflict explicitly](/images/notion-shared-memory/03-memory-lifecycle.svg)
 *The memory lifecycle: write with provenance, retrieve at session start, reinforce or expire.*
 
 And they measured it. On a 500-query retrieval test using the open SkillRet dataset, Lore achieved 84% success. In 149 paired scenarios on tasks just outside model capability, the agent with seeded memory passed 102 times, against 82 without memory. That is the difference between memory as a feature checkbox and memory as a measured capability.
 
-![Bar chart: 82 task passes without memory versus 102 passes with seeded memory across 149 paired scenarios, with 84 percent retrieval success on 500 queries](/images/notion-shared-memory/04-lore-benchmark.png)
+![Bar chart: 82 task passes without memory versus 102 passes with seeded memory across 149 paired scenarios, with 84 percent retrieval success on 500 queries](/images/notion-shared-memory/04-lore-benchmark.svg)
 *Lore's measured lift: 102 passes with memory vs 82 without (149 paired scenarios).*
 
 ## Why Notion is attractive

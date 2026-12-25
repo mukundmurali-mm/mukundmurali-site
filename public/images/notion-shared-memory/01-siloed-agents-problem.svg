@@ -1,0 +1,53 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 640" role="img" aria-labelledby="title desc">
+<title id="title">The problem: siloed agent memory</title>
+<desc id="desc">Three agents each keep separate memory, so context is repeated and facts become inconsistent.</desc>
+<rect width="1200" height="640" fill="#f8fafc"/>
+<style>
+  .h{font:700 38px Arial,Helvetica,sans-serif;fill:#111827}
+  .t{font:700 27px Arial,Helvetica,sans-serif;fill:#111827}
+  .b{font:400 22px Arial,Helvetica,sans-serif;fill:#475569}
+  .s{font:400 20px Arial,Helvetica,sans-serif;fill:#64748b}
+  .box{fill:#ffffff;stroke:#cbd5e1;stroke-width:2}
+  .mem{fill:#eff6ff;stroke:#2563eb;stroke-width:2}
+  .dash{stroke:#94a3b8;stroke-width:3;stroke-dasharray:10 10;fill:none}
+</style>
+<text x="600" y="62" text-anchor="middle" class="h">Every agent is an island</text>
+<text x="600" y="102" text-anchor="middle" class="b">Each agent remembers only what it has seen</text>
+
+<g>
+  <rect x="60" y="150" width="320" height="330" rx="24" class="box"/>
+  <circle cx="220" cy="215" r="34" fill="#2563eb"/>
+  <text x="220" y="226" text-anchor="middle" font-family="Arial" font-size="28" font-weight="700" fill="#fff">A</text>
+  <text x="220" y="292" text-anchor="middle" class="t">Coding agent</text>
+  <rect x="105" y="325" width="230" height="92" rx="16" class="mem"/>
+  <text x="220" y="362" text-anchor="middle" class="b">Own session</text>
+  <text x="220" y="392" text-anchor="middle" class="b">memory</text>
+</g>
+<g>
+  <rect x="440" y="150" width="320" height="330" rx="24" class="box"/>
+  <circle cx="600" cy="215" r="34" fill="#2563eb"/>
+  <text x="600" y="226" text-anchor="middle" font-family="Arial" font-size="28" font-weight="700" fill="#fff">B</text>
+  <text x="600" y="292" text-anchor="middle" class="t">Personal assistant</text>
+  <rect x="485" y="325" width="230" height="92" rx="16" class="mem"/>
+  <text x="600" y="362" text-anchor="middle" class="b">Own session</text>
+  <text x="600" y="392" text-anchor="middle" class="b">memory</text>
+</g>
+<g>
+  <rect x="820" y="150" width="320" height="330" rx="24" class="box"/>
+  <circle cx="980" cy="215" r="34" fill="#2563eb"/>
+  <text x="980" y="226" text-anchor="middle" font-family="Arial" font-size="28" font-weight="700" fill="#fff">C</text>
+  <text x="980" y="292" text-anchor="middle" class="t">Always-on agent</text>
+  <rect x="865" y="325" width="230" height="92" rx="16" class="mem"/>
+  <text x="980" y="362" text-anchor="middle" class="b">Own session</text>
+  <text x="980" y="392" text-anchor="middle" class="b">memory</text>
+</g>
+
+<path d="M385 315 H435" class="dash"/><path d="M765 315 H815" class="dash"/>
+<g stroke="#dc2626" stroke-width="5" stroke-linecap="round">
+  <path d="M398 300 L422 330 M422 300 L398 330"/>
+  <path d="M778 300 L802 330 M802 300 L778 330"/>
+</g>
+
+<rect x="170" y="525" width="860" height="72" rx="18" fill="#fff7ed" stroke="#fed7aa" stroke-width="2"/>
+<text x="600" y="570" text-anchor="middle" class="b">Result: repeated context · inconsistent facts · no compounding</text>
+</svg>

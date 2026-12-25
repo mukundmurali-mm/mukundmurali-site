@@ -1,0 +1,62 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 660" role="img" aria-labelledby="title desc">
+<title id="title">Memory lifecycle: write, retrieve, reinforce or expire</title>
+<desc id="desc">An agent writes a fact with provenance and expiry. Later sessions retrieve it. Reinforcement keeps it alive, otherwise it expires. New facts can supersede old ones or be marked as conflicting.</desc>
+<rect width="1200" height="660" fill="#f8fafc"/>
+<style>
+  .h{font:700 38px Arial,Helvetica,sans-serif;fill:#111827}
+  .t{font:700 25px Arial,Helvetica,sans-serif;fill:#111827}
+  .b{font:400 21px Arial,Helvetica,sans-serif;fill:#475569}
+  .box{fill:#ffffff;stroke:#cbd5e1;stroke-width:2}
+  .accent{fill:#eff6ff;stroke:#2563eb;stroke-width:2}
+  .arrow{stroke:#2563eb;stroke-width:4;fill:none;marker-end:url(#arrow)}
+  .grey{stroke:#94a3b8;stroke-width:3;fill:none;stroke-dasharray:9 8;marker-end:url(#garrow)}
+</style>
+<defs>
+<marker id="arrow" markerWidth="10" markerHeight="10" refX="8" refY="3" orient="auto"><path d="M0,0 L0,6 L9,3 z" fill="#2563eb"/></marker>
+<marker id="garrow" markerWidth="10" markerHeight="10" refX="8" refY="3" orient="auto"><path d="M0,0 L0,6 L9,3 z" fill="#94a3b8"/></marker>
+</defs>
+<text x="600" y="58" text-anchor="middle" class="h">Memory has to stay clean</text>
+<text x="600" y="96" text-anchor="middle" class="b">Facts expire by default — reinforcement keeps them alive</text>
+
+<rect x="45" y="180" width="245" height="150" rx="20" class="box"/>
+<text x="167" y="230" text-anchor="middle" class="t">1 · Write</text>
+<text x="167" y="268" text-anchor="middle" class="b">Agent saves a fact</text>
+<text x="167" y="298" text-anchor="middle" class="b">with source + date</text>
+
+<rect x="365" y="180" width="245" height="150" rx="20" class="accent"/>
+<text x="487" y="230" text-anchor="middle" class="t">2 · Store</text>
+<text x="487" y="268" text-anchor="middle" class="b">Fact lives in Lore</text>
+<text x="487" y="298" text-anchor="middle" class="b">with an expiry</text>
+
+<rect x="685" y="180" width="245" height="150" rx="20" class="box"/>
+<text x="807" y="230" text-anchor="middle" class="t">3 · Retrieve</text>
+<text x="807" y="268" text-anchor="middle" class="b">Next session starts</text>
+<text x="807" y="298" text-anchor="middle" class="b">with context</text>
+
+<path d="M295 255 H355" class="arrow"/>
+<path d="M615 255 H675" class="arrow"/>
+
+<rect x="685" y="430" width="245" height="125" rx="20" fill="#ecfdf5" stroke="#6ee7b7" stroke-width="2"/>
+<text x="807" y="478" text-anchor="middle" class="t">Reinforced ✓</text>
+<text x="807" y="512" text-anchor="middle" class="b">stays relevant</text>
+<path d="M760 335 C760 385 760 400 775 420" class="arrow"/>
+<path d="M690 485 C570 485 520 410 510 340" class="grey"/>
+<text x="585" y="455" text-anchor="middle" class="b">refresh expiry</text>
+
+<rect x="365" y="430" width="245" height="125" rx="20" fill="#fff7ed" stroke="#fed7aa" stroke-width="2"/>
+<text x="487" y="478" text-anchor="middle" class="t">Not reinforced</text>
+<text x="487" y="512" text-anchor="middle" class="b">expires — no stale facts</text>
+<path d="M470 335 V420" class="grey"/>
+
+<rect x="45" y="430" width="245" height="125" rx="20" class="box"/>
+<text x="167" y="472" text-anchor="middle" class="t">Changed?</text>
+<text x="167" y="505" text-anchor="middle" class="b">supersedes /</text>
+<text x="167" y="532" text-anchor="middle" class="b">conflicts_with</text>
+<path d="M290 492 H355" class="grey"/>
+
+<text x="1015" y="240" text-anchor="middle" class="t">Human</text>
+<text x="1015" y="272" text-anchor="middle" class="b">reviews,</text>
+<text x="1015" y="300" text-anchor="middle" class="b">corrects,</text>
+<text x="1015" y="328" text-anchor="middle" class="b">deletes junk</text>
+<path d="M935 255 H970" class="grey"/>
+</svg>

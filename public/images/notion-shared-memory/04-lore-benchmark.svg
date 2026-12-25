@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 620" role="img" aria-labelledby="title desc">
+<title id="title">Lore benchmark: memory improves task passes</title>
+<desc id="desc">Across 149 paired scenarios, agents with seeded memory passed 102 times versus 82 without memory. Retrieval success was 84 percent on 500 queries.</desc>
+<rect width="1200" height="620" fill="#f8fafc"/>
+<style>
+  .h{font:700 38px Arial,Helvetica,sans-serif;fill:#111827}
+  .t{font:700 26px Arial,Helvetica,sans-serif;fill:#111827}
+  .b{font:400 22px Arial,Helvetica,sans-serif;fill:#475569}
+  .n{font:700 44px Arial,Helvetica,sans-serif;fill:#111827}
+</style>
+<text x="600" y="62" text-anchor="middle" class="h">Does memory actually help?</text>
+<text x="600" y="102" text-anchor="middle" class="b">149 paired scenarios · tasks just outside model capability</text>
+
+<text x="355" y="185" text-anchor="middle" class="t">Without memory</text>
+<rect x="235" y="215" width="240" height="246" rx="14" fill="#cbd5e1"/>
+<text x="355" y="205" text-anchor="middle" class="n"></text>
+<text x="355" y="515" text-anchor="middle" class="n">82</text>
+<text x="355" y="550" text-anchor="middle" class="b">passes</text>
+
+<text x="845" y="185" text-anchor="middle" class="t">With seeded memory</text>
+<rect x="725" y="155" width="240" height="306" rx="14" fill="#2563eb"/>
+<text x="845" y="515" text-anchor="middle" class="n">102</text>
+<text x="845" y="550" text-anchor="middle" class="b">passes</text>
+
+<line x1="150" y1="461" x2="1050" y2="461" stroke="#94a3b8" stroke-width="2"/>
+<rect x="390" y="565" width="420" height="42" rx="21" fill="#eff6ff" stroke="#bfdbfe" stroke-width="2"/>
+<text x="600" y="594" text-anchor="middle" class="b">Retrieval success: 84% · 500 queries</text>
+</svg>
